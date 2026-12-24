@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='51bbfb20d2a393f31eeed2e7a2bee68fedaa4730f5f354a8e3183c58005c2dae' _.fcp.WorkbookFingerprinting.true...creator-author-id='51bbfb20d2a393f31eeed2e7a2bee68fedaa4730f5f354a8e3183c58005c2dae' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='51bbfb20d2a393f31eeed2e7a2bee68fedaa4730f5f354a8e3183c58005c2dae' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='51bbfb20d2a393f31eeed2e7a2bee68fedaa4730f5f354a8e3183c58005c2dae' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <ExternalImageContentForZones />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Global AI in Education' inline='true' name='federated.1wrcq1t1fifttz10uetcy14rbtkl' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Global AI in Education' name='textscan.098b2490mbr2ej1bu6d1z0pjgdkn'>
+            <connection class='textscan' directory='C:/Users/Admin/Downloads' filename='Global AI in Education.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.098b2490mbr2ej1bu6d1z0pjgdkn' name='Global AI in Education.csv' table='[Global AI in Education#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='integer' name='month' ordinal='1' />
+            <column datatype='string' name='country' ordinal='2' />
+            <column datatype='string' name='region' ordinal='3' />
+            <column datatype='integer' name='student_ai_usage_pct' ordinal='4' />
+            <column datatype='integer' name='teacher_ai_usage_pct' ordinal='5' />
+            <column datatype='integer' name='schools_ai_adoption_pct' ordinal='6' />
+            <column datatype='integer' name='avg_daily_ai_usage_min' ordinal='7' />
+            <column datatype='string' name='top_ai_tool' ordinal='8' />
+            <column datatype='integer' name='internet_penetration_pct' ordinal='9' />
+            <column datatype='real' name='education_index' ordinal='10' />
+            <column datatype='string' name='government_ai_policy' ordinal='11' />
+            <column datatype='integer' name='urban_ai_usage_pct' ordinal='12' />
+            <column datatype='integer' name='rural_ai_usage_pct' ordinal='13' />
+            <column datatype='string' name='ai_in_curriculum' ordinal='14' />
+            <column datatype='integer' name='gender_gap_ai_usage_pct' ordinal='15' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[country]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>country</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>student_ai_usage_pct</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[student_ai_usage_pct]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>student_ai_usage_pct</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>teacher_ai_usage_pct</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[teacher_ai_usage_pct]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>teacher_ai_usage_pct</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>schools_ai_adoption_pct</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[schools_ai_adoption_pct]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>schools_ai_adoption_pct</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_daily_ai_usage_min</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[avg_daily_ai_usage_min]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>avg_daily_ai_usage_min</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>top_ai_tool</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[top_ai_tool]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>top_ai_tool</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>internet_penetration_pct</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[internet_penetration_pct]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>internet_penetration_pct</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>education_index</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[education_index]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>education_index</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>government_ai_policy</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[government_ai_policy]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>government_ai_policy</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>urban_ai_usage_pct</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[urban_ai_usage_pct]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>urban_ai_usage_pct</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rural_ai_usage_pct</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rural_ai_usage_pct]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>rural_ai_usage_pct</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ai_in_curriculum</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ai_in_curriculum]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>ai_in_curriculum</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender_gap_ai_usage_pct</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[gender_gap_ai_usage_pct]</local-name>
+            <parent-name>[Global AI in Education.csv]</parent-name>
+            <remote-alias>gender_gap_ai_usage_pct</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Global AI in Education.csv' datatype='table' name='[__tableau_internal_object_id__].[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]' role='measure' type='quantitative' />
+      <column caption='Ai In Curriculum' datatype='string' name='[ai_in_curriculum]' role='dimension' type='nominal' />
+      <column caption='Avg Daily Ai Usage Min' datatype='integer' name='[avg_daily_ai_usage_min]' role='measure' type='quantitative' />
+      <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Education Index' datatype='real' name='[education_index]' role='measure' type='quantitative' />
+      <column caption='Gender Gap Ai Usage Pct' datatype='integer' name='[gender_gap_ai_usage_pct]' role='measure' type='quantitative' />
+      <column caption='Government Ai Policy' datatype='string' name='[government_ai_policy]' role='dimension' type='nominal' />
+      <column caption='Internet Penetration Pct' datatype='integer' name='[internet_penetration_pct]' role='measure' type='quantitative' />
+      <column caption='Month' datatype='integer' name='[month]' role='dimension' type='quantitative' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal' />
+      <column caption='Rural Ai Usage Pct' datatype='integer' name='[rural_ai_usage_pct]' role='measure' type='quantitative' />
+      <column caption='Schools Ai Adoption Pct' datatype='integer' name='[schools_ai_adoption_pct]' role='measure' type='quantitative' />
+      <column caption='Student Ai Usage Pct' datatype='integer' name='[student_ai_usage_pct]' role='measure' type='quantitative' />
+      <column caption='Teacher Ai Usage Pct' datatype='integer' name='[teacher_ai_usage_pct]' role='measure' type='quantitative' />
+      <column caption='Top Ai Tool' datatype='string' name='[top_ai_tool]' role='dimension' type='nominal' />
+      <column caption='Urban Ai Usage Pct' datatype='integer' name='[urban_ai_usage_pct]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <group caption='Action (Country)' hidden='true' name='[Action (Country)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[country]' />
+        </groupfilter>
+      </group>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Admin/AppData/Local/Temp/TableauTemp/#TableauTemp_1o7vlbe1gck84a19d6tpd0bc8u51.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='10/31/2026 05:17:56 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>month</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>region</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>student_ai_usage_pct</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[student_ai_usage_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>student_ai_usage_pct</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>65</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>teacher_ai_usage_pct</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[teacher_ai_usage_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>teacher_ai_usage_pct</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>61</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>schools_ai_adoption_pct</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[schools_ai_adoption_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>schools_ai_adoption_pct</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>63</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_daily_ai_usage_min</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[avg_daily_ai_usage_min]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_daily_ai_usage_min</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>56</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>top_ai_tool</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[top_ai_tool]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>top_ai_tool</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>internet_penetration_pct</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[internet_penetration_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>internet_penetration_pct</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>education_index</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[education_index]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>education_index</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>government_ai_policy</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[government_ai_policy]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>government_ai_policy</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>urban_ai_usage_pct</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[urban_ai_usage_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>urban_ai_usage_pct</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>70</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rural_ai_usage_pct</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[rural_ai_usage_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>rural_ai_usage_pct</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>58</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ai_in_curriculum</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ai_in_curriculum]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ai_in_curriculum</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gender_gap_ai_usage_pct</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[gender_gap_ai_usage_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gender_gap_ai_usage_pct</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Global AI in Education.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Global AI in Education.csv_81129FECA79D454D946561BB731A5226]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Global AI in Education.csv' id='Global AI in Education.csv_81129FECA79D454D946561BB731A5226'>
+            <properties context=''>
+              <relation connection='textscan.098b2490mbr2ej1bu6d1z0pjgdkn' name='Global AI in Education.csv' table='[Global AI in Education#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='year' ordinal='0' />
+                  <column datatype='integer' name='month' ordinal='1' />
+                  <column datatype='string' name='country' ordinal='2' />
+                  <column datatype='string' name='region' ordinal='3' />
+                  <column datatype='integer' name='student_ai_usage_pct' ordinal='4' />
+                  <column datatype='integer' name='teacher_ai_usage_pct' ordinal='5' />
+                  <column datatype='integer' name='schools_ai_adoption_pct' ordinal='6' />
+                  <column datatype='integer' name='avg_daily_ai_usage_min' ordinal='7' />
+                  <column datatype='string' name='top_ai_tool' ordinal='8' />
+                  <column datatype='integer' name='internet_penetration_pct' ordinal='9' />
+                  <column datatype='real' name='education_index' ordinal='10' />
+                  <column datatype='string' name='government_ai_policy' ordinal='11' />
+                  <column datatype='integer' name='urban_ai_usage_pct' ordinal='12' />
+                  <column datatype='integer' name='rural_ai_usage_pct' ordinal='13' />
+                  <column datatype='string' name='ai_in_curriculum' ordinal='14' />
+                  <column datatype='integer' name='gender_gap_ai_usage_pct' ordinal='15' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_E422DD7D112D4881AB48F2528C9250DB]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Global AI Usage by Country' type='sheet' worksheet='Student AI Usage by Country ' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Global AI Usage by Country' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='School AI Adoption by Country'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#e15759' fontsize='16'>School AI Adoption by Country</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Global AI in Education' name='federated.1wrcq1t1fifttz10uetcy14rbtkl' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.1wrcq1t1fifttz10uetcy14rbtkl'>
+            <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
+            <column caption='Schools Ai Adoption Pct' datatype='integer' name='[schools_ai_adoption_pct]' role='measure' type='quantitative' />
+            <column-instance column='[schools_ai_adoption_pct]' derivation='Sum' name='[sum:schools_ai_adoption_pct:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1wrcq1t1fifttz10uetcy14rbtkl].[Action (Country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_E422DD7D112D4881AB48F2528C9250DB]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1wrcq1t1fifttz10uetcy14rbtkl].[none:country:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1wrcq1t1fifttz10uetcy14rbtkl].[sum:schools_ai_adoption_pct:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[Action (Country)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[none:country:nk]</rows>
+        <cols>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[sum:schools_ai_adoption_pct:qk]</cols>
+      </table>
+      <simple-id uuid='{B9E3F7B4-7B7C-4F86-8C76-DAE34B505EE8}' />
+    </worksheet>
+    <worksheet name='Student AI Usage by Country '>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#e15759' fontsize='16'>Student AI Usage by Country</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Global AI in Education' name='federated.1wrcq1t1fifttz10uetcy14rbtkl' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.1wrcq1t1fifttz10uetcy14rbtkl'>
+            <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
+            <column caption='Student Ai Usage Pct' datatype='integer' name='[student_ai_usage_pct]' role='measure' type='quantitative' />
+            <column-instance column='[student_ai_usage_pct]' derivation='Sum' name='[sum:student_ai_usage_pct:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='517' />
+                <format attr='maxwidth' value='517' />
+                <format attr='minheight' value='200' />
+                <format attr='maxheight' value='200' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[none:country:nk]</rows>
+        <cols>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[sum:student_ai_usage_pct:qk]</cols>
+      </table>
+      <simple-id uuid='{93E6D161-D7F4-4E0F-ACB9-10AB69BA7D3B}' />
+    </worksheet>
+    <worksheet name='Teacher AI Usage by Country'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#e15759' fontsize='16'>Teacher AI Usage byCountry</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Global AI in Education' name='federated.1wrcq1t1fifttz10uetcy14rbtkl' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.1wrcq1t1fifttz10uetcy14rbtkl'>
+            <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[teacher_ai_usage_pct]' derivation='Sum' name='[sum:teacher_ai_usage_pct:qk]' pivot='key' type='quantitative' />
+            <column caption='Teacher Ai Usage Pct' datatype='integer' name='[teacher_ai_usage_pct]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1wrcq1t1fifttz10uetcy14rbtkl].[Action (Country)]'>
+            <groupfilter function='level-members' level='[country]' user:ui-action-filter='[Action1_E422DD7D112D4881AB48F2528C9250DB]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[Action (Country)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.1wrcq1t1fifttz10uetcy14rbtkl].[sum:teacher_ai_usage_pct:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[none:country:nk]</rows>
+        <cols>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[sum:teacher_ai_usage_pct:qk]</cols>
+      </table>
+      <simple-id uuid='{7B073148-3FA3-44DC-878C-C0DB89CF0BD2}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Global AI Usage by Country'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#d37295' fontsize='24'>Global AI Adoption in Eduction Dashboard</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='dash-title'>
+          <format attr='background-color' value='#f9eee8' />
+        </style-rule>
+      </style>
+      <size maxheight='860' maxwidth='1600' minheight='560' minwidth='1200' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97184' id='13' param='vert' type-v2='layout-flow' w='98666' x='667' y='1408'>
+            <zone fixed-size='49' h='10035' id='14' is-fixed='true' type-v2='title' w='98666' x='667' y='1408'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='87149' id='9' param='horz' type-v2='layout-flow' w='98666' x='667' y='11443'>
+              <zone h='87149' id='7' type-v2='layout-basic' w='81499' x='667' y='11443'>
+                <zone h='43574' id='3' name='Student AI Usage by Country ' w='78833' x='667' y='11443'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='43575' id='5' name='Teacher AI Usage by Country' w='40741' x='667' y='55017'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='43575' id='6' name='School AI Adoption by Country' w='40758' x='41408' y='55017'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='43574' id='17' image-file-url='https://www.shutterstock.com/image-photo/ai-smart-learning-artificial-intelligence-assistant-2640467611?trackingId=03dee723-eb2c-4468-b141-e312e6cde7c1&amp;listId=searchResults' is-centered='0' is-scaled='1' type-v2='bitmap' url='https://www.shutterstock.com/image-photo/ai-smart-learning-artificial-intelligence-assistant-2640467611?trackingId=03dee723-eb2c-4468-b141-e312e6cde7c1&amp;listId=searchResults' w='2666' x='79500' y='11443'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone fixed-size='206' h='87149' id='8' is-fixed='true' param='vert' type-v2='layout-flow' w='17167' x='82166' y='11443'>
+                <zone fixed-size='24' h='5633' id='11' is-fixed='true' type-v2='empty' w='17167' x='82166' y='11443'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='54929' id='15' type-v2='text' w='17167' x='82166' y='17076'>
+                  <formatted-text>
+                    <run fontcolor='#ff007f' fontsize='18'>Key Insights :-</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#aa00ff' fontsize='14'>- AI usage is highest in China (92%) among students.</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#aa00ff' fontsize='14'>- Teachers in advanced countries are adopting AI more widely.</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#aa00ff' fontsize='14'>- Schools in North America show strong AI adoption.</run>
+                    <run>Æ&#10;</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#d37295' fontsize='24'>Global AI Adoption in Eduction Dashboard</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1300' minheight='1300' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='19' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97184' id='18' param='vert' type-v2='layout-flow' w='98666' x='667' y='1408'>
+                <zone fixed-size='49' h='10035' id='14' type-v2='title' w='98666' x='667' y='1408'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43574' id='3' is-fixed='true' name='Student AI Usage by Country ' w='78833' x='667' y='11443'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43574' id='17' image-file-url='https://www.shutterstock.com/image-photo/ai-smart-learning-artificial-intelligence-assistant-2640467611?trackingId=03dee723-eb2c-4468-b141-e312e6cde7c1&amp;listId=searchResults' is-centered='0' is-fixed='true' is-scaled='1' type-v2='bitmap' url='https://www.shutterstock.com/image-photo/ai-smart-learning-artificial-intelligence-assistant-2640467611?trackingId=03dee723-eb2c-4468-b141-e312e6cde7c1&amp;listId=searchResults' w='2666' x='79500' y='11443'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='54929' id='15' type-v2='text' w='17167' x='82166' y='17076'>
+                  <formatted-text>
+                    <run fontcolor='#ff007f' fontsize='18'>Key Insights :-</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#aa00ff' fontsize='14'>- AI usage is highest in China (92%) among students.</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#aa00ff' fontsize='14'>- Teachers in advanced countries are adopting AI more widely.</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#aa00ff' fontsize='14'>- Schools in North America show strong AI adoption.</run>
+                    <run>Æ&#10;</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43575' id='5' is-fixed='true' name='Teacher AI Usage by Country' w='40741' x='667' y='55017'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43575' id='6' is-fixed='true' name='School AI Adoption by Country' w='40758' x='41408' y='55017'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{68AD0BF8-FF25-495E-A719-92BA4035E3C4}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Teacher AI Usage by Country'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[none:country:nk]</field>
+            <field>[federated.1wrcq1t1fifttz10uetcy14rbtkl].[sum:teacher_ai_usage_pct:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BEF10F2A-F7A2-4273-B288-CA152FF2E880}' />
+    </window>
+    <window class='worksheet' name='School AI Adoption by Country'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0A78E66C-8092-47AC-88FD-0FBC4BDD7977}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Global AI Usage by Country'>
+      <viewpoints>
+        <viewpoint name='School AI Adoption by Country' />
+        <viewpoint name='Student AI Usage by Country ' />
+        <viewpoint name='Teacher AI Usage by Country' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{9BE5A828-BD63-428E-92D4-66B4CB010C22}' />
+    </window>
+    <window class='worksheet' name='Student AI Usage by Country '>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F0045768-CCD4-4D98-AE29-0248F26D6F84}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Global AI Usage by Country' width='192'>
+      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
+      rkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='School AI Adoption by Country' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nO2d129cWZ7fPzdVIquYkxhEipKo3Oq8HWZ20u5418YY++J93if7fzD84FcD
+      Cxh+NAz4yTC88GKxXo93d7pH00GtVmzlQIk5FckqVpGVbt1wzvFDUaFb6m4qFUOdD0BIrKp7
+      f+dc1veecL/ndwyllEKjaVDM7S6ARrOdaAFoGhotAE1DowWgaWi0ADQNjRaApqHRAtA0NFoA
+      moZGC0DT0GgBaBoaLQBNQ6MFoGlotAA0DY0WgKah0QLQNDRaAJqGRgtA09BoAWgaGi2ALeL7
+      ft1jep5X95hCCMIwrGvMIAgQQtQ1JtSur133qLuU7Vg6LaVsiJhKqW27vloAW6Tqh/znv71c
+      15hSCEzLqmtMpWoCMIz6dQ6UlGAYGIZRt5hQu75aAFtECMm5W/PbXQzNK2bPjAGEX2LixiXO
+      X75BpuSjsne5m/32Z9zCCstrle0poGZHsicEoLx1rp79kmLqAEdHe6nmNwiLCywUJH7VxQ8l
+      CjAsC9syUUohpUQEHq4XUut+KqSsDQClVOhkSY3BnugCFWfGWe8+wa+GOwBoaQOmYfb2JW6u
+      R5FhwP4T7xCrbJB3HVLREtfO38BqbaValQwcPEJvtMrk7AKWbVMIIpw4epC4syfuD5ofYA/8
+      hQVrayGdnfGn3ukaOszYkTE6m1wyWZfKRpqlrEsYegSqmeHDRxhOxsiVc9jxJL29vbS0JqnO
+      zLJYcbehLpp6swdaAJNEwmDZfXr6LpFqozkBxZhDWT7ZqTGIJppJNiUwIhEMQ1HZWGFmagnl
+      GOSz67Rsw3Sgpv7sAQEYdIx08825KVY7m2g2AStC7DnPks+voGJ9HDvcgrGwvheaRs0W2AMC
+      ALvlIB+ddDn/1TkiUYPEvlO83THAwOb7iVQPyrRJyF76InFsR9HVY2AC0dZWOiyLTsNiKTvP
+      nZvzFCMpDkad7aySpk4Yeyc7tEJJicTAMl/k/q2QQqAMC8t8+oFMbr3IX/2n3758MTU7ij3R
+      AtQwMEyLF39uamBa3385LMvk41NDL3z2F0EIgVXvJ8GbYx/jhW4iL4aUEgMD4xk3nteJEGIv
+      tQCvF8/ziEajdY3pui7x+NOzW6+TIAgAcJz6dQF938c0TWy7vvdj13X1WE/T2GgBaBqaPTQG
+      eL1UqgH/9q//sa4xFQqD+vaLH/aH6xm1Zjypd01rcbUAtohSinyput3F0Lxi9lgXyGP23jQ/
+      amIQVR6M3yKz7pFbWWBlraTNbw3KHhNASGZ+GR9QIiQUAcV8nnLwcLmdQoYBnlel4rqEAuJN
+      KZriEUAhQp+q5xEIqQXRIOzZLlDx/lf8djJgdF8H7lqOwx/9kmRpkkvX52jvaWM+vUbHoCSz
+      NEM10s9gi8/tBzPEohHSG4r33jtNS2zPXh7NJnv2LywqHoc+/FPeaYf0zU9YK0N5fJzed3/N
+      0aSPhcACKpUSFRkSG+ri4HBIZr2AujPJonuElljzdldD85rZY12gJzH47hJTr+rQ2mLxrP5N
+      fmmC8Zk1ookEMctAd4Iagz3bAjyL5raQ8evThCmP1XWX9v7H71W8EqGMY8mAUOgVYY3CHhNA
+      lJETh4gDjJxgpKn2auvgCeIxSBx9H29uhWpo0j94gNZmh+b9hxBWM03WAaoiQzWA/lPH6W56
+      XkO1ZjfSYF4gxcPaPp2C44fe027QvUqDCeDFKZUrfH5jsa4xg8DHcSJ1jSmlQCnq6kIVIsQw
+      TMw6OlChdn21ALaIdoO+PrQbVKPZJvbYIPj1IaUivVasa8xq1SMWq2+i2jAUgKrr3TgIAkzT
+      rPvin2pVJ8fdMq4X8O/+Wg+C9xo/3gVSCiFq2dI2X0CE4pnz5EopRBgin3NUIUSAEI8PUjJE
+      yFosKUJCIb9ThudDhj6hznKieQZbEIBg6v4N5lfLmy+UuXv1Ac80BsuQ5bkHFDxwS+vkN8pb
+      eqC08OASk+nHZyzMXmUiD0oEzI1fZ2J5ndXlOdYKL5Yvf+Xu59xbe6FDNXucLXSBFOVSAZF4
+      6KgUFNdLSCSBF6LCMqtFQXdXB45p0dq1D8cRpKenyfhNjB0aIB6LY4Quq6s54u3dtGy6L2Xo
+      U/UDvO/cnkN3nXJcUVmfYWrF4p3RFpzQwXAcpBAIJagW8lRI0NnWjAnI0MP1BLbj4DgRLEMR
+      hj6eF+CFNRkqJamsZ1hzLfb1dmAZEAY+MiiTLUJXVwo3lyGItNKRitU9Xbem/rzEGKDE5//7
+      75Ejx+iNedy7l+TDjw5x58pndL/5c2bujLMkolS9MkcPDXDv8nU6xo4w//WnJI7/ggPGFL+/
+      sMDQ4RHWFjP0tj4+swwDMvO3ya+scuxPfkHKCbh24wqx7jfpY5kzFy/Qd+QdgulLpN//KaPB
+      PF/cWGb/wX7yN67R8id/ycHyNX53Ocfo2ADrS3naBiB950tuZJoZ6RR8cmeC994/xfiZ/0W+
+      8026/AV+/3uXk28cZmnhAe9//D6dzfWd9tTUn5caBCe7xzj24dtEi0Xk7ds8nq9IceSd03R6
+      zRw9PIA3+SVpu4t9IiDREWFxfImEMcvIz/+UE0mLWTI82blRUuDmlnBlGx88NR0dZfiNP+Lk
+      ocNUrAL3hM9M2uWNd99joCvJamGeZXym76zx5q9/yf6oQdqfYw2X9HzI6V++TY9VpVq9ykau
+      QkvvKKNvnCa20kak3+PE4WGipRv4qv5b9mjqz4+PAQyDaCSCErWvt/LzbHj2o/w739tJUIpH
+      ljLDprmllfaODgZH3uXDd/pRIUQitfDftZ5ZTozBk7/kV0cFl2/O4Ylv5/U0asV6ooiSMFSg
+      BL4XAopQWkQs42FRHpXpocvTtExM3cVpeH68BTAs9nW2c+HaJdxyP5WlWVrGPvzR3Jsxx2T+
+      zk1cd4ODQwdITF7jm0oLEUI6R9+gd6SVz86cpdzlsJjNc/DEkzHBMC3a95+i5fyX3J6P/IBS
+      Iwzva+XK3fPcv5+keb1MMxGGBh0+//wr9qdsspkN+vriDIw0cev8FfKpgJVSjIGDCcrprV0o
+      zd5kS1YIJUPcUpGKLzEth2RLEsdUeG6AE49iSEkQBNiRCIHnYkUSWCqgVCzgE6Ul1YSslii5
+      PobtEE80E7UExY0ioTJwIhFisTiOXfuai8BFmHEipiL0PQLDwlICw4pgIQmVwnEcVOARGDaG
+      X6FYqSKVZOHqVVI/+ReMRgM2NgoIZeFEbKLxZmx8ysUSgaxlh05EbQLfw4rEMES4eV6b0PMx
+      HAf7CW+KNsPtTfaAF0hSWFkknSuCEVIMWjl9cuiVP+HTAtib7AEBAEoRBh6BNIhEIs9Mbvuy
+      uG6V5fX6bpqxHQY8IQRK1dsKEW5aIeprTfM8b48IoA5oN+jrQ7tBNZptQpvhtkgQSs7emqpr
+      TN8PiETqu1GHkBKUqqszMxQC0zDqviDG9wMtgK3iByH/5W8vbncxNK+YVyI5KUJKxcJjx6VX
+      4Pt8ayJ0KRZcnsecqaRkI5sleOI1v7JBemGOxdU8vtDDGM2L8UoEEFYrjN+6TumhF2L1JjdX
+      n/1ZEZbJ5yooGbI8N052Cxu3yyBg+s4dHn00zPHN+ZtkyxVyKwsspPN41Spzk5PPdqlusjZ5
+      mxWd31bzBK+mCyQl1UqFR+6ZsFL7slYyTKxWMQOX0IzQN7ifmOkQjYK/scK9O7dw+mz8/h56
+      WmBxPk01NEh09NHf0URQzLK87mFKQcl/Il72AbNmL39xcBTbkCglyc1Ocef2OAXDZF/PIE0i
+      T6YYYKgAO9lLq1lk4u4tXDdGtauLwTaL5eVliq4k3t7DYGeCQiZDSSiUcujsbidm13eFkqb+
+      vN5RR/Yu5+9nUdFm/MxdJtJVqpUFbt1YJJAhgR/i+x5BGLBy7xaLVYfOVofJa9fI+SXuXLzG
+      ajkAAsInVwZ2HGKEWc6c+ZyJdBHDMhChjx8EeJ5HKBV+pUhVAMEa187foyxC/DAg8Dz80Gdl
+      7gEzmZCu9ggTl2+w4Wa5cmsKXyi8SoXwBRffaHYXr04ATxjLpHjcw+8ZOcbo0D76+tpR/mOH
+      Zay1l/1DfRw4fIz9vRbTM+s4okImX8URWbKrK6xGR3hrbJi+3gFaE0/Ectp568MP+KO3xihN
+      XeTrmyukeocZ6u9n7OgRupMmhumQnb3H+HSatYUlRGsvQ309DI8d41BvE+mVVVRQJZNziXgZ
+      VsMmOu0iE/NZ7GjiBXea1Ow2XkkXyLRMbMci8AVEYGWlQvMhoMoPbjWipERKCTg0JaIk9w2w
+      L+EwNDSAJVaZrpYJDTCfSFoFQOgjrTitHQmOHFNcH5+nKo8hpagtx1RFLp+f4OSf/YwOe4M/
+      rF6qxVMCKQDDJB5LEm/vZag3xVD/IGYigfOTXzNWyXPv3CXy0Y843a2T4+51XokArFic/vYo
+      Fz/7jK5WxXKln193AukoMbumANOOEJEGpukQixlgWkRNxfUv/4nc4dMcOtnP2S8+YyIVATp4
+      7+M3GE2e4fef5HCkj7STjD4MWF3h008uoBJt4FcYOPURybiJcFf54ndnGDv9Fv3tHpcuXCQa
+      bFAya27SRGuCy5/+lpXDJ3h7qIdz5y8xP+HgeUk++PlhJi5/A02dlHyLg1E9Q9wIvFIrhAg8
+      fFlbP7A1O05tWaXhRLDN2kKYIJQ4jl1bjqgUYeCjLAfnuz4RJfGDEMtxsB52v6TACyVOxMFE
+      4nsBlvOEN0gpwiAA28Y2TZSSBEGI7Twsr8Sr+lhOBPs78bQZbm/ySm9zlhPl+ZwrJk70ceo/
+      w7SIRJ6YeTEM7Mj3+G8Mk0jkO2kDTYvoo+NNIt/17hgG9hPHGE+dwyQa+56VDgbE690q1PaO
+      q39M6hx3O+q5GVeb4baINsO9PrQZTqPZJrQANA2NnurYIp4f8l//7/W6xhQixLLq+yeSSoKi
+      rs5MKQWGYWAY9b0fCxFqAWyVUEg+vVJfO7Tm9bPrBSADl/mpcVaLgqa2XvYP9ND0ArM11UKe
+      krBpT5o8mF5laGiw/rM+mrqz68cAolphNVegrXcfKTPHH/75PEUUSkqUUsjNf5WUCCGQUn3r
+      dyEEQtYyEykAWWVmbgnP14mxGoHdf4tTYMea6e7pI2kmSd+5RIWQjclFiJaZX7E4dqSX1YV5
+      sCKUA5ODo/upZqaZWVqnWq3SNHiUg80hldCho2nX3xM0z8HuFwCS/MI4X66uEVY9ekdP0U7I
+      jYlvyLYe4sTBAeLRKO2dXQgZsnbtPgtdXYy09zFsx7l14zqRaIJKboLFaoL+zo7trpCmjuwB
+      AZi0DYzxzvE3cdxlbly4y8qhLjA6ePP9k3Sb4G4sszA1hYtiJb2GdVIQjUdZmlgkNfoRR/ub
+      ydzb7npotoM9IIDaNFoQBMTirbRQqa1Msxyczd7M+kYaz97HW6e6mSj6+IYkNzPOdLWFD44l
+      v2Xf1jQWu14ApmMT5uf43T9MYpkOPcfe5ydNFrN9nTx0+bSlepieecA3l6YpuBYHLMXC8gqh
+      G+XS11laBo8xnGqjMx7FNKP09XbiOHo1WCPQIF4ghRQCifmUy3OraDfo3mTXtwBbw8C07Jea
+      87Usk7cP972yEm0FIQWWWd+WSKnalHA9U8dLJTEw6r4jj5CiUVqAl0e7QV8f2g2q0WwTDdIF
+      enn8QPA/z1yra8wwDOt+V9weM5zcNMPVtwsUhtoMt2WCUPB3X+qHBXuN3dMF8svMTi88yvzm
+      V8sUihVE4LGWW+PFrDuKciHHRsnb0n7Gmr3H7hFAeZnb177k8mQJqaC8kWFhMYtUgsD3N3en
+      VyglHxngatR2rw+FrKVWUZtmuM2fMAgIQ/nUsVoQjcHu6QIpgTNymuj0RdI9PyUmBWFY2/za
+      DwKUUri5NFPLGzTFbXJulLeODVBMzzCdq2IKRdeBQ/SQY6rooLJT0DVGuxEQIgkqBRaWljEM
+      k4qKcXC4n6i9e+4Pmhdjl/2FEwwMppifWeBh5kLplZiZmabiukxOPiBwWmhttZibXkZVstyc
+      WqW9p5++Fpfrt9Oo0hIXzl0mZ7bSkrDJpudIZ0qYlk1zMkUylWD9wQTpis6i2wjsnhZgk97h
+      A8ycv0c23gE8fkgkAoE0IgwO7aM1mqMpUsArFlivlEitpimZ4LhlPKB19A3eO94LCPKbx/tu
+      gfTMJBtVn/TMMs3v6/UAjcCuE4ARbePUgSj/eH2F0eGhR6+btkngexSKLi2izIZXxYl34sTb
+      GBoeIWYbDO2XRDfu4Dxj15VMZgHZdICP3+vgTuVL6rw8VbNN7B4BOE10JG3AoGngNGNT/4+S
+      E8O0I7S1tRGJJTh+5ADnL3zC/XiMULVjJXt5u3eJM2f+QNwMiQ+/zU97U3Q0PRZAU7IVKxKh
+      I9rB5K1xzucDckWDY3VejK7ZHvaOFUL4LM1N4ce7iaw/4Opakn/50TGgtoONpLYN5/c/aqnN
+      FinDeqZhTpvh9iZ75zZnOnT29rG6vIbfPMwfj7Q/fmtLRjgDy/5+/4tpGhweaP/e918HUirM
+      17Dn8Q+hNqeT6/lUVqpavHpnR5RS7aEW4DWjzXCvD22G02i2CS0ATUOzd8YArxnXC/gP//2L
+      usaUUtZ982g2bSD1HAMouTnmqPMgQEqpBbBVpFSMz61tdzE0r5jdIwClkGGJO1eushrGOHby
+      NL0tkR8/7kcoLi6y6jgc6O7elj0aNNvLrhkDhJUM5z75ksjBd/j47TG8UhEAEQb4foDYnMyS
+      QiBEQKlYItg0DCkpCAKfIBSPXZ5KEgYBbqFIwXWpLZwPa+eSUrtBG4Rd0gIo8otpGDrC4c7a
+      fqn7+6G6MsnVhQItjk/G6+Sjd0dZvvoZN0o2XakY1UoTb314gpUb51i3OpDlLC3D7zLaafDg
+      2kXyZityZQUxepjq+ip3J2aIRBxy1Qhvnz5KU0SnRtnr7JIWQFLwPFKRxLdejXYOMjbYS6qt
+      D2P2CtMVcPMhYx9+xFtvvEMHy6x70H/wBH3tKZrjEebvT5DbmGLF7eX0qeMcGhmkOQKxZDsH
+      R4ZpbW9Fzs8zX3G3p6qaurJLWgCDhO2QFU9alCX5mbvcL5q0xhy8wCUIIYKJE7GxANNUKMrc
+      ++Y2dHUgylWCIIL0XJyOI8Rsi4ppYhhQyMzzYHaNppYYXqVKoJ8PNgS7pAUw6N7XSX5+jrn0
+      CpnVZTIbJbKrReKtHXR3dZCMfY+WwzzLBZu+nh7aWlPYJhjRJJX0JKu5HGvrBQIBhVIOabfR
+      29VBMhHVA+IGYde0AFbLAH98usqV+1NEbEms7xiHD/Vzcy7L/AbEho7SHQXz4MFHqwQ6hw4S
+      ifUytj/N4sI80rcYHO6hpaWNA703WJydJ5AWXalWupwYudISi0sFnN5+umL1tT1otodd5wVS
+      SqKUsZlGo5YYF8P8wUxmtWP4duoNpWpmqEcOUYWSCoXxTAOadoPuTXZJC/AYw6j12R9ibiF1
+      4HeP2XwR03ryRQPD/H5HomNb/OuPx563uC/FduQFUptTwHXNCyRk7dpvQ16gXdcCbBfaDfr6
+      0G5QjWab2HVdoO1Eyvo2llKqusdUis3NBesXV0oFRv3rKqXSAtgqZdfnr/7j3213MTSvGN0F
+      0jQ0O08AYY5zZz7lzuzGcxnSyrkc3hY/K9wNLn71KcslSTY9SzpT0ua3BmXHCaC6NEnWaqO0
+      PEtVAlLgh5tJqmSIH9Q2tBOBR6XiEgiJCH2mLlxgoVKh6oc1R6iUiIcOUCnwqhWqVR8JoBQi
+      FCgMmlvaSTVHAYUIPFy3ShBqN2ijsLPGALLK1ILg5JEBsrPzFMsBcX+Kf3pg8ps/OgTFu/zT
+      jRZ+85bgd58tsP9AC4VyhOFeg/HZaYxzDtmB4xyOlJkoLZIZLzP80Qc05+6xIlswy8sEzYd5
+      c7T5YUCWpsdxo/s50CG4PTFDIuYwt+zx7kfv0pGo31SgZnvYUQIIy+tkMTgWTVAVPqvFEt1O
+      gOttNlTSx60K8Mq4Cqzmfbx1qJ2IbXJydI7mX/2KfiB3/ybLGcXP/uLPSdrgtxymOr1APrDI
+      Lk/jDp98HDPwCSxJLNXBcF+JxWwef2mZZc/TAmgAdlQXqLC+Sm5+hiuXLjK7Msf45Bryic3T
+      HiU8bx3j5+8dIuGn+fKT86yJ2nuPH+lF6T8wTNIG8Ln19SXoGGBwoJe4LXnWo7/M/D0mlz36
+      h4boScXRCdIbgx3VAhRyWQ59/BuO98dBFbn4z1fIOCPEi1Pcn7CorM4S0k5QzDC3skFLc4y4
+      vYYXQjTucffKTap9A7TDE34eH78qcYtrFLNreN+T8zaUPm7FYD2TJlesknj2xzR7jB1lhahs
+      rGE0dRC3ARSVfA6SKdzVZcrCwDAUkaZOOuMB6WwBADuSpKu7BVHKsLBaJt7WRWfUwDNNmmMx
+      QFHMLJKrgm3YOIkYbalmKqUCsWQbwi0gzTgx02M1m0eZFoQWLX2dNDuP7w/aDLc32VEC2Mlo
+      AexNtAC2SLnicnOmvmlRfN8nEnn5zBfPgxQCpcCy67ceOgxDTMPEfEZS4teJ7/taAFtFu0Ff
+      H9oNqtFsE7oF2CIV12UqXaxrTM/3iEbq2+oIIVAo7DpuEBKEAaZpYm1hcdOrxPO9nTUNupOp
+      eiH//r+d2e5iaF4xO7ILJPwK67kc+Y0iXhA+88EVMqRccRFPeMhl6OH6Yf0Kqtn17EgBFJZv
+      8fWFWzyYnOLmtRuk1ytPfyjc4OadB1Sq8vFLpSyL2dKzz7mwQNbbql9U0yjsyC6QVJKuA29w
+      ejRB7sFFbszn6Gk2KZdcQqWwoglSj0quEF6FsrBoijbTakZQMqRSKuGFEuwYqZjB4r07bASH
+      UK0dtCbjeOUSvlAYVoRksgnhl3HLAW45TxjroK8zhV3n7Yk09WdHtgBgYJoWlmWipIFjQXl9
+      lfmlVdZXp/n87HUq4aYt2i9y7+oVFjY8qit3uXB/hXB9ji8v3GZjI8fU/DJetcTaWobluTnm
+      l3NUq0UWZubIr69x4/LXzKxUWJ77hi/OXKUYVLl95SrZsm4tGoEd2QIId4OLn/4Ndy410zdy
+      lFMnu0hYLvbCIjP5HMuzAaUPhgnLeW5fXsQcfJO3u5ME87XjTTuKXcmwXNnH2NA+4s0RRvaP
+      0nX8OGPJJFJ4NMcEU7OzpDN54oUSPdEkR94Y4tBokjBTQSJ/uJCaPcGOFIAVb+G9X3/IW4c2
+      ffsy4N71G/ip4/zitIVZuFr7XKyZjhabxUKBQHQ/Ot5M7uOXv/kN5dwcX/3uM07+q18AErH5
+      nS5lbnIv08Ef/+wU09cuUK5tiQLUfZMSzTazIwXwFIZJzIKpmbuUF/JMriqOAIbl0Dt6hNj0
+      FS7cjvFuW+3j1fwCl66O09zRimfaOIZBvNPkiz98wdrQKGPdUSrZca58NcX0UpFDpw5ua/U0
+      28eOfBD2sEhPpjFUKPxqFZwYjmk8nentu8gQtxrgRGPYmxngROARYhN1LMLAQyibiGN961yG
+      8XhdwZOZyrQZbm+yI1uAp1LkGQYGBtH4c7j0LYdE07f9LHYk9qjCTiTG97ld6pyhT7ON7MgW
+      YCdSrVbxRX2VUa1WicVidY0ZihCUwrbrZ4YLgk0rhFVfK0S1Wt2ZLcBOxDAMUk319eU4piQe
+      r2/MIKjNjNfXDWpsixvUMeVOfQ6g0dQH3QJsET8U/P2523WNGQRBXe/EUNs8WilV1+6IEALD
+      MOq+KXgQBFoAWyUIBP/jk5vbXQzNK2ZHCqBaWGUhnUNFUwz09xJ3dE9N83rYWd8spfBW7/HF
+      N3NYiSZMf53Z2VVCHqbslsjNSSul1DN+JFJu/n/zs+qpz37794dN/sOfh+XQk2ONwc5qAYI8
+      F29mOfneu/QlH89+KClYW5pkZUNgR2P09g9hy3UquQqrxQqd/fsIl+coSBPfq2A4SaKGi28m
+      GT4wgllYJF0IsVSIk+yhty1Cevo+RRyCokdqcJhOx8UjRUdbgiC/wDJdDLXXdwpSU392VAsQ
+      VsqEiSjNEZPMzB3OfnGWu3M5/DDD+L0cHf0DmIUVppdWWV+7z9kvb+IZDlE7ZPb+PCTb6Gr3
+      mHiwTqqzH1WYZjnnY1g2sUQTMcNncmKcUsVjaX4G32mlLxlwf2ENUVpnYn4RIQPmxqcphnph
+      TSOwo1oA07KxTQulLDqHjpBoS3P37gpetMhCUdKeXsDzFW7VRUXjDB/dzxtH+jCNMnasjf6B
+      XqJeic72CH3dnfi5OF4ocaurzMzlcUvrZMMER0ODeEsX/ft66SgXMCsWLb29iMl75HIJls1m
+      3kjVNxuDZnvYWQJIpEhW77CwXuFYbzOGaQAKM9FOZ9Jl4MABIlIiLZv82j0cx/nB7VFrCObu
+      zTLw0z9nX7DCuWv3H7/15KF2Cye6ff4wvsz+ZBvxaH2fSmq2hx0lAKwEJ949xeWvzvAP1xLY
+      okL7gT8ilmilP/k5X3y6gGk6DB5/i55EgkTiYfFNmlubsQDTjJHaXC4WjScxIzaR7jgTF7/m
+      gbuBSPbg2BaJ5mZsA7DjtCYcwCA1dpqmv/0/JH7+l1jaD9QQ7EwvkFKEYYBhOViPliUqRBCg
+      rAj2c45clJKEocCy7e9tMZQUVDL3uTSheP/DY8S/8zHtBt2b7KwW4CGGge18NyWggfXUa1s9
+      nYnzI88ShO+yVonyxpuDT335AQzTYKAr9ULxXxSlJIZR33mKp6zodYpZC1ffZlcpuUNbgB2I
+      To34+tjO1IhaAFukWq3W9a4INY9MvS3CUtbWjdbTlyOlxDCMbbm+O7MLtAMxDKPuLcB2tDrh
+      5vOPet6Nt2s9gOd5O+tBmEZTb7QANA2N7gJtkXoP0LYrZr09+QCWZdW9/w+166sHwZqGRneB
+      NA2NFoCmodECeE7CQpqLX53lznzu0eKcl0EJn6XJ21y9co10wUcBMnCZvX2R81fvU/Br8/Iq
+      KDF14yLnb0xR9MQr2cZbBGUmH0xQdGtTn8+qm5ub5cJXX3N/aeOlYypvg1uXz1uzrCgAAATj
+      SURBVHH24i3ymzHLmWnOf/U1EyuPd9/ZSI9z7qsLzOfcl44pwyozd69x5cpNspup9J+8vloA
+      z0FYWuKLS1P0HxolfPANd3Mvm0HaZ/rKOdK0sX+4j4XrXzG3HrJ4/zKLfjv9qZCb39yi7Fe5
+      f+s661YnfXaeS7enH6eve1FUyMq9r/nD1QlyG9Vn1k1W5vn6yhJ9oyN4E+e5s+q/8BdSVjKc
+      PXuVSO8oY/u7MA0I1ic5dzPL0KH9bFw/z0RJIEsTnL9ZYOjgflZunGUmH7yECHwmz31OJrqP
+      kf0d3D/7exZK8lvXVwtgyyjy6RzJwQH2dfVx4u1upu+svuQdymbwzZ/w9ug+2js6SNgBge+y
+      uuAxeuIgA0MDWLhsZIqUqpL9B0fYf3gYuZLBfcm6lJcf8KDYydhgHKWeXbf1iRkSR44x1NvL
+      8LEhchPziBeMuLaySrR7kOGedto6u2iJGaxMrdFz5AD7uvdx/HQr07ezZG/dp/3ttxno6aV/
+      uJPcwstcY4/8hkF3XyftHV0kbI+KV/nW9dXToFtGUZXQFImCAWaqBXM1S5UhXtytY2LbisDN
+      M3HlItmWY7zXHrJCiiYHDGUTCQQl1wdlE4kYYMRpq2yQBYZeMKqobnBvbp3Rw0dYeHDje+u2
+      Zlu0DNfukZbdjFFZxmP0hb40FW+V6QvLZNP3qZYUxz/+EENapCK1sxmpFlQ2y5pj0d5WmxKN
+      GDH8aoGQfl7MBtnE2JuDfPWPf8NXVcnQqZ8w1hLwzRPXVwvgOTCVQigBCgh8RCz6vflFt4oo
+      L/P1udukDr3FT4c7MYwSpgoQtdX8BCY4lgUIpARMgWc6vIxBYmX6Kg+my/jqNtNTs6xXWhnt
+      N5+qW9Sq4AabSQgIkGbkhbsMptPCsQ+PcPxYH5TG+b8XFjmeUgQPu3K+j4rGiJoSPwCiIBGY
+      RuzFPaLhBjdupnnrz/4NvXHBjfOfs5A59a3rq7tAW8agJWGwmN1AKkFhap7o8L6XvIMETF++
+      TtOxdzk22L6Z9SJOMrrG0pqPXyoRKEVzS5xQ+mxsVAk2MuSTbbS/RNRU10FOnz5IWypFPB6j
+      qSlB2zPq1t3jMDeVJxSCSmYOOgdeWHgt0TgrG6v4gUAKgR2J05EMmF0uIaSgMD1PfHgfvQMR
+      JsdzCCkori/jtHa9+DWWLhuuTcJRCGHiOArPi3zr+uoHYc+D8pi+dJZ7ZQspm/nZT9+kyXkZ
+      A1eBy789w/h6ufZropMPPvqYbmOFi9cmMFG0HnyPUyOtlBbucP7uKpYh6D/2LmN9LS+fxVp6
+      PJiYpKVrhO5W8xl1k9w/93tmXJvQ6ORnPztN4kVvmcpn8eYVbq+F4Accef9DhlKK22e/YDG0
+      COxe/vSnJ3DwuXrmn8kTQcRG+MkHh4m9RD3L6Zv84fIi0Ygg1nWS994cIshOPbq+WgDPjSIM
+      QgzLfmK12quPIYVAKBPnieVvUgRIanunvZ7IT9dNKYkIBeYPrKZ7HkQYoIzHdait1pNYtvXo
+      /EpKQvHt116c2rUMpYFjm5uWi8fXVwtA09DoMYCmodEC0DQ0WgCahkYLQNPQaAFoGhotAE1D
+      owWgaWi0ADQNjRaApqHRAtA0NFoAmoZGC0DT0GgBaBoaLQBNQ6MFoGlotAA0DY0WgKah0QLQ
+      NDRaAJqG5v8DcBZiYigIwIQAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Student AI Usage by Country ' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Teacher AI Usage by Country' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nO2d2W9cV57fP3etncV9J0WKpCyJsixZbdk97e7p7kxPkpnn/AHzlPwPQYDO
+      a4ABgjwGAfIU5GEwmCzT6aS7x92225asfaEoStzFfat9ues5eShKomypTctScanzAQQQVffe
+      3z1X9b1n+57f0aSUEoWiQdEP+gYUioNECUDR0CgBKBoaJQBFQ6MEoGholAAUDY0SgKKhUQJQ
+      NDRKAIqGRglA0dAoASgaGiUARUOjBKBoaJQAFA2NEoCioVECUDQ0SgCKhkYJQNHQKAHsE8/z
+      6h7Tdd1jH1MIUfdnu7eMSgD75CCWTgshVMy3HM+sa+QjjOMF/Me/v1HXmCIM0Q3jmMeUCCHQ
+      9frF3FtGJYB9EoaCLyeWDvo2FG+YQ9gEcnky9YC1/NtrFwqvwuzjB+QdQSGzSSZfReWGaUwO
+      nQCCnRmuL2yxPL2IJwEpCJ+22aQgFHL3z5AgCBBSIkXIoz/8nuUgIAwFUspnnwshkVISBgFB
+      GCIBGXhsri1TCTR0w8DQNWpV8e41hVSCaBAOWRMoYG0+x8lTw3jb65QdgR2sc2dd49JYD1SX
+      ubMY59KYwb2b80RbYjh+jL42waPZGXTLZrt7jLEUZGSBlftrtJ8/T7K4yKYXQfdKRDtOcaL5
+      aTxJpZjHNS2issTs4jKGaVLwbc6dGSVmHbr3g+INc6j+h6VTYMmzGWxvJi4luWIZnAwzq9na
+      Ae4WM8tF2JllwY3T2t7D8GAXTa09DHR1M3buHKO9zbi5Da59NUHXuXfpa06Q7uyjsyVNwrZY
+      mn1I9dkggCS3vc5OrooZS9Hd3U26OYWzsMhKpXpQj0FRRw5VDVDO7ZDZXGJqUuJvLrIU6We4
+      7yUHtp9iaO4+S0suukxy6r0R4pEoyXSaJJDBYnD8PYa7m4GQuQdTbIkYopSn6OiELxl1q+Q3
+      WJhbRVoa2e0c6QMYDlTUn0NVA+QLW7SfuMipkWHGP7yAtbZG2bCwZUDVqVIqVxFAKGxGzl/g
+      1FAfYnuOLQfQfYqFCo4XADqW+bRoJVZXPE6cPsOpkSFS9stjZ7MbyGgPZ8+8Q3970+F6MIq3
+      xqGqASyjiZOnh+mIAbRz/uQEpVgfpyK3uXf/Pk65ysn+FGFxjVsTa6SSJn7rKF0x8N/p44ur
+      X1EePsPp5mbano1lpxgctJiduIdwBE1dPUQsm67eAeKmhtHeTcyM0W73sLq9xOT9JYp2E6MR
+      6wCfhKJeaEchO7SUgjCUGIaBpu1+JkJCAYaho2kayNqECrqO/vSgb5y/e+zLoyDCEKk9HRV6
+      kUyuyN/8h1+94ZIpDppDVQO8Ck3TMb92p5puYOovHPTKGcyXnf+So9CNVx9kGDofnx/c1/2+
+      KcIwxKjzTHDdY+6+uOo5+7y3jEeiBjgMuK5LJBKpa8xqtUosFjvWMZ+a4aLRaN1i7i2j6usp
+      GholAEVDcyT6AIeBiuPzr//213WNKZFovKrTfjxi7hpb6hzzeTwlgH0ipSRbcg76NhRvmCMv
+      gNAp8uD2VdbLBqm2bgZ6++jtSn/ntl1pZ4NcYNHbovPlrTnOv3uOpsQrZs0Ux4Yj3wcQnodv
+      NXHhw484N5hk8otrZJCEQYiUAt/3EVISBj6u6+IHNbdo6Hs4joPjOHhBiB1L0JSIoRFSLlcR
+      Qg2ONQJHvgZ4joZu2cRjcXRcHt+cJIgWWdiI88MPTvBkehorGmcr53L+4nv46w95OL9FLpsl
+      feZjLjRVWPGijA8lDrogijpyDAQgKG4tcb/s4RULNPWfIYlkfnuB6sif8S9+0Y0pA+zhITay
+      eeTmCsulKhfG3qejZ5Wv7jxhdLibYGWCkgMSJYBG4hgIQCfdfZKRcxeJhSXmrn3FYrkHrA7O
+      vNONpUF+c5Gp2RzdA23ETB2BRAZ57t2ap3f8fTpTJpsHXQzFgXAMBCAp7azycMIibkqyZThp
+      QkEzeGrpcb0SXmhh4uOHkojwmL52jWXZTmtxg3W98+h3hhSvxZEXgBFLcGJwkJ1ySBjq9F34
+      AX0Ri/i5sWeNmZb2IfqcNRxP0n3mNG3pFF7vSU77JkLUOsVNvScYCw10I8K746eIR4/8o1Hs
+      gwbxAkmelvLVbtA/jXKDHk8aRADfn1K5wqf3Vuoa0/c9LKu+cxH1jimlJAwDTLN+6y/2llEJ
+      YJ8oN+jbQblBFYoDRPX09okQkrWdYl1jOo5LNBoc65hCSHzfJxLx6xZzbxmVAPZJ1fX5N3+r
+      OsHHjaMlACnwPZ8QDcuyXrp297siwhABtfXG3/8OFUeMoyMAGbA9P8XUShZhWHQNnuad/uZv
+      P+9byM3O8iQS4b0TJ97ATSqOGkdEAJLq1iK3F4tc+ugj0pag7NQmsHyngheCHYthGTqh6yI0
+      n52tIunOTmKmgQw9HNdD6haxqF1704uAqutRdX2EHdmtXVxcX2BFItim8dpzBoqjw5ERwNZm
+      nvb+QVpjtfHipiRU16e5s1qlLeLyaLbKj//6J6x/8vfcjw5wtreZu9cnufTX/4zCxFWKkW68
+      7RnC1ve5eNLg2u+vYvWfRF9fxRs6hZPb5OHcE+JRi5n5HB/87Ed0qfUAx54jMgwqCRGY2oup
+      M2KdA/TYPhsZB297jvUqGGYHl3/6Y8bfeZehToEbQPfgMGF+g3wxYGd9nWJxBb3rB1w+P87Y
+      8AlSUYg2tdCTjrKTzVFZ3WTzALZEUtSfIyIAneZ4hPVMhqcZO6UMmL92lZ2mE3z44YeMdkUR
+      AjTghZaL2OTqH+c5ceEy758/RcoUSBGgmRaaVkuDLiWszT9gsRDn0uUPON3Xiq6p+cFG4Ig0
+      gTSa+wZoX73Ob363TVMkwOg+S5+ts7O0yMSmYDVb5eRLzzWQosjiowcUNrZwrQ6sZDfVG19x
+      S/SSXVgj9u44hgmFzAaPJ9aZXcsxqn7/DcERskJIQs+hUKoiJEQSKeJGSL5YQTMsTL32GW4V
+      LRbDBHy3imZF8cs5qgGYhoVp20QjJm65QMUVmJZNJBbF1kKKxRJStzDQiaTi2PrzClKZ4Y4n
+      R6QGANAw7BgtrXt9KhYtrV/zkOzxsViR2t9mqoWvu1tiyWZiyb2fmKRb6uv1URw8R6gGOFiq
+      VYf1XH03zTgIA169Y0pZs0LYdv1G3PaWUQlgnyg36NtBuUEVigPkCPUBDhY/EPxxYq6uMT3P
+      x7bru1FHvWNKKQnCEOvb89e/MfaWUQlgn3h+wH/6+2sHfRuKN8yxaQKJ0GVnfYWllXXKbogs
+      b7JZfvEY3y1RrNTPd644/BwTAQQs3f2SBys5SoUMq2sZgs273P1ash+vmiNXVBYHxXOORROo
+      uniXiaCfv7w0gqmDEKA/gfzmEnN+hdCK09vfj25EiFg6oV9mbXkDSUDOsxjo7yNpBmQyGQKp
+      EepRujtasQzlBj3uHIMaIGRrzaG3vwXL0NE0vbYZHlDO59FiKcprD1jc8shvPOLhQh63muHB
+      rUlKWgwy68xubCECj3LVBeEye/s+GxX3oAumqAPHQAAahqEjXjKd0Ts6zvBAL11daYS3Z52r
+      ZtDWd5KTQwP0tbVhGAFoEr+wxaPpWVbnV8n4qq/QCBwDAei09cdZf7yBs2vtlLLm8uRbFrTs
+      /XZjZYaC3suf//QnvDfciXEMnozi2zkWfYBo12nG16/wq3/43yRjEO27xI+aozydWzTMCJau
+      YWgRIraOpmvPxoF1y8IyDJKxOA/mZrhWmGJlvcJZTSmgEThGVgiJCAICdGzzdfacrW2aEWoW
+      tvnNH79ygx5PjkUNUENDNy1e31KlYVgRXikdDWKROj8uCXVPVdEIMffEO0Y1wNtFmeHeDsoM
+      p1AcIEoAiobmGPUB3i6uF/Cf//FuXWOGYYBh1Pe/qN4xJRIhBIb+OgMXr8feMioB7JMgFPzu
+      Zn3t0Iq3z6EUQCWzzPTCGjLaztjoCRK2aqkp3g6H65clQ/KLt/l8IkPP8CjdKcnK8iYBIEWI
+      5zj4YW3QSj6d8RUCIWvVqAh9XC+oLbLwXfzwad4fiQhDwlAg5dNzBUIEuG5tI225u1dY7eJC
+      bZTdIByuGsDLcXeuwoUPPqAzaUNLC93UfvxrcxNsOTa6DOkZPo0ttihuFFnKlugfPYm7MEVW
+      i6H5BSphnHRcx5cWJ0+PY2RmWMxLbOGiN/Ux1BVn4cFNsnoSo+ISGxihJ1LBkc10d6ZwNmdZ
+      1voY64wf9BNRvGUOVQ0QVCuIqE3c0ticn+DTT/7A3ekNHG+Vx3MuPQN9xMMKCyurFHPzfHXj
+      Ce29/bQmYGu9QseJIYaGExRyNoPDYyTYYTvrEkm10dGaJhHRWVp4RLHikS9VaOkeYqw3wvJm
+      ATNwmFtZIQgdFmY20QxVAzQCh6oG0E0LXdMR0qBz+BzJ9lUmH+zgN5XYciT5zQ08aWLoGlJP
+      MHJ2mJH+TjRK6FaCltY0EbeJVMKmuSlJPmrhhpLs6ixzWYl0suyUDIJQw46laG1J01SKoWV1
+      kh1dWFP32dxOkLHivJes7wSU4mA4VDWAHkvT5meZ38rh+z5BECDR0JOdtMdsOvr6OTn2DqcG
+      u9ANHcMw9zGDHrA2v0Hvuxe4+O5Z2pOv0LyRYnwAvpxcIRFvI6Y63g3BoaoBMGKM//Ayd778
+      kt9N2ZjSp2P0MrFYiqGuZa599jmaEaH/7Hm6Emmam59aE0zaetqwAMNI0tlZK1aiqZ1INELy
+      RCvTt24w71UwmruJRiyaW9uJ6IDdRE+LCWgkRi/Scft/kLz4AWoxWGNwOL1AUhKGIRgGxjNP
+      f20kR2rmd/bqSykIQ4FuGOivWCMgwoDy2n2+Wkry44/GiHztMOUGPZ4crhrgKZqG8Y08MRr6
+      a85QapqO+RKL816E75DXuvnx5a5v/PgBDEPn0qme14r/uoQirOsM6UHElIAUAl2vX5NzbxkP
+      Zw1wCFFu0LeDcoMqFAfI4WwCHUI8P+S/f3KnrjGDIMCsY8rAg4kpCUOBYdSv2bW3jEoA+8QP
+      Qv7h86mDvg3FG+aYNYECcltZvjWhifDZ2lyjVA0oFzLkSy6qI9SYHDMBeCxMzlLluVkuDALC
+      Z8Y2uWuM81hfX6FYCQh8nyAQu98JxK4pTgmiMThmTSBJ4PlIwN2Y5t6GRwyBMCKcfOcdIn6W
+      hflVjIjJVqZIax+EgU+AwK8UWF5dR9N0KjLK6FAfkW8ZOlUcfY7t/3B1ZZaM2ULP4AB2YY6V
+      Amw9vs2GaKKluZl41EJDsr32hLWtErphkkw1kWqKk5ueYa3iHHQRFHXgmNUAezHp6O2jvQX8
+      lMmOgNxWyOhfDNIqKiTj0Rd8RF61wNrCLHnHY21hneSH4YHduaJ+HGMBfBPDrFIoSnrifKOd
+      v7W1jEic5OPLbUxWPkclhmsMjpkADJramjEB2dRG0+5OP5FkG0kL2sbPcOWL37BhCwpGGz3D
+      OolUM4Zt0xZpY3biEVezPpmixtk6L0ZXHAwNZoXYXRopNaxvpE+sjRhJzcB8idtOmeGOJw32
+      mqsZ6l7eutEwzFdvDqfrGqf6W9/Wjb0UISS6Xl9fdr1jPl2z/SqX7ttgbxkbrAZ4fZQZ7u2g
+      zHAKxQGiBKBoaBqsD/D6VF2ff/dfP6trTFHnhSIHEnM3T5NWx37H3jIqAewTISSPnuwc9G0o
+      3jBHpwlUzXL31iTF3T57tZRjaztP4JZZWVmmGnzL+S9FkN1aZStTVua3BuUICWCLldUJrtxY
+      w5dQKe6wtp5FGibxeAJTg9pYvo/nB4Sh2D1RUC0VKDs+srYAlVBIhAgJQkkkGicaManNEQR4
+      nk8ohBJEg3CkmkBW/0U6C5MsZdpJ734mvAqra6sMxpuprj3i5kKO7maL+YzNX/3kLNuP7jBd
+      jREpZ0mfeZ8RbY072xbh4m2MkR/Rwxau3Y3p53g4s4BtW2Qcm0sXzpCw67sgXVF/jk4NAIDN
+      iaFeluZn8Hc9/jJw2dnZxq2WmVnZZHT8IqfODGI6AWF+hVvrASf7exg+GWfixjyhm2Pq/mPa
+      Lv4F7w02UcpnyBddoqlWRoeHaG5tRiwtsVSpHmxRFXXhiAkA0j0DpCvbrJZfbPSLUGLoFvF4
+      BMMw0DSNwPGQ0qVYzJN34wz1pAiBttF3GWmLv2B5KGwt8XjmCcVSGbfi4Kv5wYbgyAlAs5Kc
+      e6+XuTvTVMTzzw3bxNQCluYWWFteZbtSxW5qImHamFaUeCxNZ2+6lj3uJduoFkoZhNlCd0cb
+      qXik7hslKg6Go9MHiLUz2m0AGmZ6hMvjOaotzZgRk6ETQ8SjUU6dOcOjqVnWPIll2Wixdi6O
+      5rm3uISlCaLdY/S09jJqPE17rtHeM4hvJEhbA2RKq6ysFrC6++iI1tf2oDgYjo8XKHB5MvuQ
+      ktWBnV/gidbDzy+cBGqZxyQamq79iTe7RApZS8b7kkkZ5QY9nhwfAQAidMltZwisJK3NScw3
+      OLtYLFX4u88evbHr7YeGyAskd1MVHlBeoGMlgLeJcoO+HZQbVKE4QI5OJ/gQUO+N84SQxz6m
+      EHJ3k8M6x9yNpwSwT8pVj7/59/9w0LeheMOoJpCioTmUNUBu+TZf3Fwn2tZOT0cbfYMDpGNf
+      W6/rZbj+YI0zp0+TjNVGELzsEvOVJO/0tXzjmm4+T5BIkKjzqIricHMoa4AwdOkYu8yPLp3F
+      Li5wd34LEPiuQ6XqEIS1XJ5hGO46PEM8P8SIt9DVXJvkEoFHpVLFC0KECFi9d5fZbJaq6yGk
+      JAw8qtUqXlCbThYiJAwCCjub5Cu7zlHFseeQvg41TCtCJBqjoznJYjUkuzbLzHKJuFllsZjg
+      5z/oA0CGLk/uT5BrHWNUznMz28FPh3U+/WqOnr40GyWT90fSzM5Ps1kokusZ5fxIK/MPprHS
+      KbbWtxm9+Gdometc+6rAyXc7WF59xEc//pD2hH3Az0HxtjmUAhBemakbn5J5EseyE4ycaaY5
+      bdJbXWAzXyEzv0LxQjehU2J+8hbFaA/vd6WRKx6OFyK8gCBwkIlTXB5pJ2YbnDk1zsD4OO+k
+      UkgRcmKoi+XNHJVKkc3tPO12gvEPznDqVAq7cg9PBIASwHHnUDaBNDNC7/BpxsfPcuH98wy2
+      xliYvsdGJcqJE/20xSxCQNMNQrdAqMex9uxrarb089HlCzSJbT777RUyXkAt/Xnt+0r2Efen
+      q3QPDtLdmkQTErSaTUKZ4BqLwykA3aSprYue7i7SiSg6IHyXilNle32NQrW2BYZuxxg5/2e0
+      O4+4O7v1bBWXV86zsrqOr0WJ4+EiiaUkcxNTTM2v4lQcqoFDfnOdrYKjVn81MIfSCuE7BRyR
+      IBXf9YdIiVvOsZUtohsGobDp6k7jVD3i8QR4BTKOSWssJO/bNNsh2zsZfKmBEae7swXdL7Gy
+      vgPRJjqbo2Q2Nwl1CzSTpuYWbN1DiAjxuEG5UMaMx4nssU0rM9zx5FAK4DCiBHA8UQLYJ+VK
+      lfsL9U2L4nketl3fjni9Y0opCYIAy3p1XtY3zd4yKgHsE+UGfTsoN6hCcYCoGmCfVKpV5taK
+      dY3pei4Ru761Tr1jSinxAx/bql+za28ZD+VE2GHEcQP+7X/55KBvQ/GG+fYmkJR4noMfPM+0
+      5joe4qWHSjynSvCyL/8EnlPG9Z6fFPoOXgi1bU8dqp7/tXv4bvjVIs5rpU5UHHf2IYCQ+ekJ
+      VjbLux+UeXRnGvdlx4qQ7fUnlDwo5bbZ2insa5JpbeEui5vPr1h8cofZLMjQY+HRfZa2y2S3
+      18mXvP2U6Rtsz1xlJvtapyqOOftoAkmqlRIy+bwGKBerCEKKmTyBcMmUQzo6ukhGdZLpVizT
+      Z3l+hk0/jmSAdLoZUcmwuVMg0tRKW0sak4ByoYAnoFj1sJPPI4ZukWogyK0/Yjmf5IPTKURV
+      olsmoetQqpZxq2WqQZTunnZsPaRcKOIKDV3TiKWaiRoBhXyBQECpWtvyNPQdslsb5DyDrs4O
+      ElGLSjGL53vkiiHplhRBKYtrNdPXkcao8/ZEivrzPUaBylz/zW+ZWMrgFze4eX2Saujz6O6X
+      bJZdtlfX2VhbZWl1nWphjes3JgkjMdYfXuXhaoXK2gSffjXJVq5ILltg7668oeey/OgG1+8V
+      GL98hoQhmH10l6XNMqX1J3z+2SesFn02H9xkcrtIbnGKL289JFPI8viz3/K4LCku3uKz64/Z
+      zufZyZUAWJu8wr0nJQxvhytXb7FTrDLxx19zezFPYeUhv/unz9ipVpm6O0Gm8nq1jeJosb9O
+      8AsvwueNmkTbMGcvjhMpFnFKD/b8iJOcPHeaJjfJmVP9ONOfskGKnnIRPWGyMb9OPFxn5Md/
+      yTtxnai38kKTStM0TDzyvklEl19rRtn0nX6Pc2MjVIItpoTHkx2Pd8+/R097ks3tWdbxWJgu
+      cfGnP6PP0lgrzbBDhbVVOPeLcTp0h2LhDoVslVT7IMPjp4luxKDT5dTYEOyU8aXaKLsR+PYa
+      QNOIWRHCoPZGlM4OWd9+ppxXNhJkbbEzgG5FSTW309vby8ipj/j4cj8GtWRVAF//ieuWTfc7
+      H/OL9yxu3p6mGuz9fte1+SywjkVA2Q1ABlSru/cp5fPry9pxpu7jhRKQoGuYL0mRqGgsvr0G
+      0Az6utr5/MoXZDO9lFdW6Lz4c75tpDhu68zfuUY2u8GZd0ZJPfqCT7YSRLWA7rM/ZGi0i9/8
+      3/9HtsNmNVvk3PvfvEZT3zidS59xfyH+J+LZDJ/o5NqtT7l7N0WX79CEzfBIkl//+jf0py0y
+      uSxDPVH6R1q49dnnbDQFbDvtnHgnRmnlW5+A4hizr4kwKSWIgErVw4xEsE0DTdt9sz7744XL
+      AhIReHjCIGobIAW+54NpYe1mZQ4DDz/UiNgWmlZr+jyLh4b2jbphb4incSVOMU8l1ImaPlNX
+      btP+57/ghC0Jnl3fRNN0QBL6Ll6oEYnae6q/2v1+4889e9cqM9zxZF99AE3TwLBIJK2vff71
+      P174FsOK8MxVohnY0RebHKYV4WV7Uz//4f2pXJ5P49aEltvawROCyPC79Edq537z+hqmHX1F
+      obWX/qk43hwPK4SUCCEQEnRDfyu7jjuOgxfWVxmO49TVJHYQMaUUeL5fV/vF3jIeDyuEpqEb
+      xlt19mmaRlOivr4cSxfEYsc7Zs0NqhGtYzr6vWVUblBFQ3M8aoA64AUh//PLB3WN6ft+XReK
+      HERMKWv5neqZkn1vGZUA9onvh/y3394/6NtQvGHeSBNIBD65zA7+U7tQNUPmFZssBn6JzE75
+      pW7SV14/DNlaXX1httgp7jD3eIqZJxs4r+kSVSjeiAACp8LjyfuUnlqOtyaY2AKkrM3ICoGQ
+      tTF9ITwqZRcZ+izP3GO9tHsMtREBIQTPBqZ2zxdBwPLMDM7TgP4G1758SBCNIys7rKxmcSoV
+      ZiYnqeyeU8sD9OK/jYc3Wa7IZ9d/VbzavzfxZBSHnTfTBJIS33Wfv9VDt/a2Lq1y90mJCAGB
+      1OgbPU1Sq80zOdkVHjyYxNrRqA4OMtAmmJ1ZRaJhpPsY7UvjZJdZ3PaJ6CEFZ0+8nQXW7C4+
+      6hvANjQgYG1qkgeTj8lKGBwYI+Wts1oUmGEVLT1Ip5nn0cNJqiWbcncfYx0G809W8QKJnuri
+      VF+KreUVylInDAx6BntIWMoqcdx5u6NA2VkebUO6vYuIt8LCuoNbXePxw3WkFSEWixBLpIhF
+      NFYnHlKMttDb08rW1B223DwTN6YJI3ESiRgvOJPbz3DaWuQf/9evuLeQQaBhRWPEolGSySS2
+      qYFuEIsnSSQEj68/pGpFiEUjxBMpElGN1cU5sm6E/t4WNu8/IFPZ5v78BnYsTixqqeGxBuGN
+      dYK1Pb/QMAifXbm1d4jergg7ThOlPau+7GQr3Z1tRAaG6E7n+fyLAnEzw4prYBgVCpubZFMn
+      +cFgN8JzSUXm9tx1E+d/9HPG/TKPbl7ls51RfjDWTWf7DgMnBkkSkNkqsbA4hRs4bK1phMlL
+      dLa14A0O0R+rcvPxJo6usbzmYlIkK5sZiDzkwfQTBts7aOpQbaBG4I0IwDB1DNPAc0OwYW21
+      SnocqPAnbQUirLXBIUJz3CbaP8RgwkIOn0APN5meLOBpYCARe/u5vour20TtFMNj4xQeL+HJ
+      NkIR7h5X5M69Nd7/lz+jWc/x+83rAEgZEoaAZpCIpom19XKyJw2Dg8hYDPvyzxh2S8xeu8ZM
+      cwsXu1Jv4vEoDjFvRAB6NMFwd5rrn/2BlibBjjbCP28Dgiaa9VpjwowkSeg6hhEn3ayh6SbJ
+      mM2dz39NZux9zvxghD/+/hNmkzaa1s7lH1/kXPenfPKbTzGlj5Vo51mL3Nvi97+5ShhrRg89
+      ht//CemYjhHm+Py3/8SpCx8w1hNy9cpVIkEJP5nCBJo6W7nzT//Ixui7fDTSx5Uvr7P02MD1
+      0vzoZ2PcvXELEWuj4ticUanRG4I36gUKA49AaFiWxf5WE0oCL0CzLAyttqF1sDspou26PYPA
+      B8PE1L/WKpcCPwgxTPO590eEeKHEskw0JL7no5vW86WNu1nINMPE0DWkFARBiGE+vV+B5wbo
+      polpvBhPuUGPJ290Iswwbb7buImGaT+fddR0HWvvD13TMF+VL0bTsayviUI3sJ99pGF9PcWf
+      pmHumeXUvnENHTvy8niartHf0fSni/OGkVLs2riPc8zakLP2FgyMr4y4p4zHww1aB1RqxLfD
+      QadGVALYJ47j1PUtBRCGIYZR37mIesd8OvGof72J+xbZW0blBdonmqbVvQY4iFqn3jGFEARB
+      UNeM1HvLqOZ7FA2NEoCioVEC2Cf19Ks3UkxN0+oec2881QlWNDSqBlA0NEoAiobG+OUvf/nL
+      g76Jo0RQWOPGjbvktSRtTdHvPTcgQ4+1+Slm5lch2UoyYiD9Kk+mbjO1UqaprYWIoSH9EvMP
+      7vBowyXd3IRt6t8zfVHI5uIMmTBOOm4ROgXmJm4yuyNpbmnCNjSkl+Ph7dss5orIygIAAAWC
+      SURBVKG1JYX5PbJly8Bhff4BtyaX0GIpmuIRRDXD5N1brJQtWpuTmLqGcHa4de0Wm65Ne3Pi
+      tVPchF6ZhUeTLKxkiDS3ETM1hFdifvIW0xseTS1pIoamaoDvQlBa5bPrc/SNjRBM3+Jh5qW7
+      JHwHPOZvfskaLZwY6mH57hc8yQWsPL7BitdKX1PA/VsTlD2HxxN3yRnt9JhZrj+Yf0k2vu+A
+      FJRWHvLV/XtMzWWRwmf6wS0KkV7a2ebO5Cy+V+TOjfvQOkCrs8iN6Y3vsaG4ZP7+FeYKcc6c
+      GiJp6wivyN07ExitgyTyC9yZX0e621z5YoKW4TES2/e5uVR6zZguj7/4nFy8l4HuBA+vfM5G
+      RTA/eZ1tOumKlLh3/xGOV1YC2D+S7FqG1EA/vR09nLvUyfzk5vfcZd5k4OKPuTTSS2tbG3HT
+      x/eqbC67jJwbpX+wH4Mq+a0iJUdwYnSYE6eGEBtbvGLJ9b4IqnkeLpY4dbIDEQpCv0ohbzA8
+      NsTQSB/lXJ7ydhY3mmJosI+T50aoLq6+fFOUfVFkbU3j9Pgwza1ttKWTuKUigZHixNAAY2d6
+      2HqyQ2l9i7Crn+HuTsYuniI3tYD/WvEcckWTzu52WlvbsXWXqldhe0Nw8sxJBof7CKolitsF
+      NRO8fySOgIQdAQ30pjT65jYOg7y+c0bHNCV+NcvMzWtsp89yuTVggyYSFmjSxPZDSlUPpIlt
+      a6DFaKnk2QYGX6sYgs3Fh2jtY7RHZ1gogKRKqDURNUEzIkSKFXKuxDINDEMDLUmqnCEHdL9W
+      OTPMTy2QoYoufFL95xnvBcNIYOmgxePY2RUybhuJhAFoEEkTK81SBNq+c7wUp97t5Mr/+Ts+
+      d2H4wsd0pzyWSRM3QZM2tuNScAIlgO+CLiWhDGuLmn2PMBrh+2bQCcvrXPnyAU1j7/OToXY0
+      rYQufWpZ3CW+DpZhALuLffQQV7e+NTv3q/ALM3x+dZmesyb3M3MsZT3WRkfQpIeQgAjxTYOI
+      ru0mDAAI8HT7e5TVoOvUJX7yV+9i+xn+cGWaanMbUga1mEGAb1tEdQifZviQPoEeeb0fqJ/h
+      /lSGy3/1r2g3He5cv8ZG5iya9GrPVQgCQ8fWddUE2j8a6bjGynYeIUMKc0tEhnq/5xvEZ/7G
+      XRJnP+DsQOtuftMYqcgOqzseXqmELyXJdIxAeOTzDn5+i2yqhdbXLYXZzg8+fo/OdBOpZIxo
+      LEbMSqCzzU7Bx8lkEak46ZRJsVihWvXxtpcptnaTfu1ydpIy5lnL+YhQoJsGUTtK1clQqgZU
+      1jfROltpSRusrxYIhcBZn8PpOkHy2y/+TWSFgmMRMyVS6uiGwPOixMwtNrI+bqFAYJs0Ndlq
+      Iuw7IV3mr/+RqbKBEEl++pOL3zNzRIEbv/qER7ndDQjj7fzwRx/TqW1w7c4MOpLm0cucH26m
+      tDzJ1YebGFpI39kPeKcn/fKk3N+B8vZjpjNtXBhrIfNkkuvTW9gypO/ch4z1JMjO3OSr+TKa
+      hPHLHzLQ/PqNvcL6Y27eX0G3AhLd41w41cn249vcXSmhS4Ozlz6gr8Vmc+KPXF8HGRj82c9+
+      SGvk9Z5v7sltvri3gWUJUj3vcendPqprU1yfXMGQIZ2nP+TsQEoJ4LsjCfznq8reVgwRhoRS
+      xzKfV9Ii9BEYGMb3HQJ9RcwgQGjGC6vhwsBHam8mpggDQlnbmefp3kBhECA1E9PYk1TB98Ew
+      0PXvE3P3GQoN69lLavcz9Gd7VCgBKBoa1QdQNDRKAIqGRglA0dAoASgaGiUARUOjBKBoaJQA
+      FA2NEoCioVECUDQ0SgCKhkYJQNHQKAEoGholAEVDowSgaGiUABQNjRKAoqFRAlA0NEoAioZG
+      CUDR0Px/jbJvWUOX7gcAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
